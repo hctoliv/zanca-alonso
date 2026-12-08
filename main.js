@@ -1,4 +1,6 @@
 (() => {
+  /* sem zoom no celular (pinça e toque duplo, inclusive iPhone) */
+  ['gesturestart', 'gesturechange', 'gestureend'].forEach(t => document.addEventListener(t, e => e.preventDefault()));
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.documentElement;
